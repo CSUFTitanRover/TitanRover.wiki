@@ -7,3 +7,4 @@ Welcome to the TitanRover wiki!
 <h2> Controls </h2> </br>
 <h2> External Systems </h2> </br>
 <h2> UI </h2> </br>
+<h2> Administration </h2>
