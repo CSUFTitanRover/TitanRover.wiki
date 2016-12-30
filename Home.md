@@ -8,3 +8,4 @@ Welcome to the TitanRover wiki!
 ##External Systems
 ##UI
 ##Administration
+[How to Document](https://github.com/CSUFTitanRover/TitanRover/wiki/Documentation---How-to%3F)
