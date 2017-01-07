@@ -5,7 +5,8 @@
 ##Sensors
 [Rover Sensors](https://github.com/CSUFTitanRover/TitanRover/blob/master2017/DataTransfer/ScienceSensors/ScieceCache/README/readme.md)
 ##Controls
-[Start Up Scripts](https://github.com/CSUFTitanRover/TitanRover/blob/master2017/StartUpScripts/README.md)  
+[Start Up Scripts](https://github.com/CSUFTitanRover/TitanRover/blob/master2017/StartUpScripts/README.md) 
+[Raspberry Pi 3 Issues](https://docs.google.com/document/d/1CLro6MLkwYSAdWlgnMMtt6wqt0Dmx5h0OGCsvWuHskw/edit?usp=sharing) 
 ##External Systems
 ##Communications  
 [Data Communications](https://github.com/CSUFTitanRover/TitanRover/blob/master2017/DataTransfer/README.md)  
