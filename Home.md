@@ -1,4 +1,4 @@
-* #Welcome to the TitanRover master2017 wiki!
+#Welcome to the TitanRover master2017 wiki!
 
 ##Mobility
 ##Robotics
