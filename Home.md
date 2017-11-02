@@ -17,4 +17,4 @@
 ## Runt Rover
 [Motor Control ](https://docs.google.com/document/d/1YKHXKNbDb13brRu5ljkMVLh_Lb2AR_TCWjxiC22oIYM/edit?usp=sharing) 
 ## Administration
-[How to Document](https://github.com/CSUFTitanRover/TitanRover/wiki/Documentation---How-to%3F)
+[How to Document](https://github.com/CSUFTitanRover/TitanRover/wiki/Documentation---How-to%3F)                 
